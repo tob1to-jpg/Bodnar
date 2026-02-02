@@ -1,1 +1,2 @@
 This is the initial content
+Here is an update to the file
